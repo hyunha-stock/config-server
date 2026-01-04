@@ -57,7 +57,7 @@ jib {
 
 	to {
 		image = "docker.io/nohyunha95/config-server"
-		tags = ["0.0.4", "latest"]
+		tags = ["0.0.5", "latest"]
 	}
 
 	container {
